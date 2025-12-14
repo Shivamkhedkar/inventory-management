@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventory Management</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div id="loginPage" class="page active">
+    <div class="login-container">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+
+
+  <div id="managerPage" class="page">
+    <header>
+      <h2>Manager Dashboard</h2>
+      <button id="logoutBtn">⎋ Log out</button>
+    </header>
+    <main>
+      <section class="form-section">
+        <h3>Add Product</h3>
+        <form id="addProductForm">
+          <input type="text" id="productName" placeholder="Product Name" required>
+          <input type="number" id="productQty" placeholder="Quantity" required>
+          <input type="number" id="productPrice" placeholder="Price" required>
+          <button type="submit">Add</button>
+        </form>
+      </section>
+
+      <section>
+        <h3>Products</h3>
+        <table id="productTable">
+          <thead>
+            <tr>
+              <th>Name</th><th>Qty</th><th>Price</th><th>Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+
+      <section class="charts">
+        <div class="chart-box">
+          <h3>Stock Levels</h3>
+          <canvas id="stockChart"></canvas>
+        </div>
+        <div class="chart-box">
+          <h3>Sales Revenue</h3>
+          <canvas id="salesChart"></canvas>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+  <div id="staffPage" class="page">
+    <header>
+      <h2>Staff Dashboard</h2>
+      <button id="logoutBtnStaff">⎋</button>
+    </header>
+    <main>
+      <section>
+        <h3>Sell Products</h3>
+        <table id="sellTable">
+          <thead>
+            <tr>
+              <th>Name</th><th>Qty</th><th>Price</th><th>Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
